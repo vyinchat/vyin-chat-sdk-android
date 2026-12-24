@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.10.1] - 2026-12-23
+
+### Bug Fixes
+
+- Fixed push notification mute/unmute settings not taking effect because `GroupChannel`/`OpenChannel` updates replaced the cached channel instead of updating it in place.
+- Fixed file upload retry reusing parts from a previous failed attempt and omitting their ETags from the multipart complete request, which could corrupt or fail retried media uploads.
+
+---
+
 ## [1.10.0] - 2026-04-29
 
 ### Breaking Changes
